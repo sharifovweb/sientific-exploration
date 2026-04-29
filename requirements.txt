@@ -1,0 +1,11 @@
+pyTelegramBotAPI
+requests
+beautifulsoup4
+Pillow
+qrcode
+openpyxl
+pypdf
+python-dotenv
+lxml
+pdf2image
+reportlab

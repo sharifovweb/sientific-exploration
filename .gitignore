@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+certificate/
+excel/
+File/
+JSON_Files/
+artifacts/
+scratch/
+test_output.pdf
